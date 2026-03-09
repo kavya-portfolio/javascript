@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // localstorage
+        localStorage.setItem("user1", "kavya");
+        localStorage.setItem("user2", "anusha");
+        localStorage.setItem("user3", "nisarga");
+        localStorage.setItem("user4", "annapoorna");
+        localStorage.setItem("user5", "vani");
+
+        let user4 = localStorage.getItem("user4");
+        console.log(user4);
+        document.writeln(`<h1>Username : ${user4}</h1>`)
+
+        localStorage.removeItem("user2");
+
+        localStorage.clear();
+
+        // session storage
+        sessionStorage.setItem("user1", "kavya");
+        sessionStorage.setItem("user2", "anusha");
+         sessionStorage.setItem("user3","k");
+         sessionStorage.setItem ("user","p");                 
+        </script>
+</body>
+
+</html>

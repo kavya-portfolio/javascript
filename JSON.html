@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        let user ={
+            name : "kavya",
+            age : 23,
+            city : "tumkur",
+            company : "MNC"
+        };
+        console.log(user);
+        console.log(user.name);
+        console.log(typeof(user));
+
+        let x1 = JSON.stringify(user);
+        console.log(x1);
+        console.log(x1.name);
+        console.log(typeof(x1));
+
+        let x2 = JSON.parse(x1);
+        console.log(x2);
+        console.log(typeof(x2));
+        console.log(x2.name); 
+
+
+        // JSON datatypes:
+
+        let JSONObj = '{"name,"kavya","age",25}';
+        console.log(jsonObj);
+        console.log(typeof(jsonObj));
+        let jsObj =- JSON.parse(jsonObj);
+        console.log(jsonObj);
+
+
+    let jsonArrays = '{"tech":["html","js","REact","java","MysQl"]}';
+    console.log(jsonArrays);
+
+    let jsonArrays = JSON.parse(jsonArrays);
+    consoke.log(jsonArrays.tech);
+    jsonArrays.tech.map(val)=>{
+        consol.log(val);
+    }
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in javascritp</title>
+</head>
+<body>
+    
+
+    <script>
+
+        <h1>Arrays in js</h1>
+        // let users = ["rakshitha ", "vivek", "sudhakar bhat","bhuvan","hemanth"];
+        // console.log(users);
+        // user.push("annapoorana");
+        // user.push("rakshitha","tulasi","sunitha");
+        // console.log(users);
+
+
+        //  let users = ["rakshitha ", "vivek", "sudhakar bhat","bhuvan","hemanth"];
+        //  console.log(users);
+        //  user.pop("annapoorna")
+        //  console.log(users);
+
+        //  let users = ["rakshitha ", "vivek", "sudhakar bhat","bhuvan","hemanth"];
+        //  console.log(users);
+        //  user.unshift("kavya");
+        //  user.unshift("annapoorna","anusha");
+        //  console.log(users);
+
+        //  let users = ["rakshitha ", "vivek", "sudhakar bhat","bhuvan","hemanth"];
+        //  console.log(users);
+        //  user.shift("kavya");
+        //  console.log(users);
+        // -------------------------------------------------------------------------------[]
+
+
+
+        // LENGTH ARRAY
+
+        // let user1 = "Hemanth";
+        // let user2 = "Kavya";
+        // let user3 = "Annapoorna";
+        // let user4 = "Sai";
+        // let user5 = "Venkat";
+        // let user6 = "Anusha";
+        // console.log(user1);
+        // console.log(user2);
+        // console.log(user3);
+        // console.log(user4);
+        // console.log(user5);
+        // console.log(user6);
+        // array literal way
+        // let users = ["Chandan" , "Bhuvan","Vinayak" ,"Sunitha" , "Tulasi","Tejas"];
+        // console.log(users , typeof(users));
+        // console.log(users[0]);
+        // console.log(users[1]);
+        // console.log(users[2]);
+        // console.log(users[3]);
+        // console.log(users[4]);
+        // for(let i=0 ; i<=users.length-1;i++)
+        //     {
+        //         console.log(users[i]);
+        //     }
+
+        // heterogenous array
+        // let arr = [10 , 20 , true , null , undefined , 10.45 , NaN , [5,15],{name:"excelr" , startedIn:2013}];
+        // console.log(arr);
+        // console.log(arr[8].name);
+        // console.log(arr[7][0]);
+
+
+        // array constructor way
+        // let x = new Array(5,1,3,8,9,2,3);
+        // console.log(x);//[5, 1, 3, 8, 9, 2, 3]
+        // x.
+
+
+        //length
+        // let arr = [10,20,30,40,50,20 , 60,20 ];
+        // console.log(arr.length);
+
+
+        // indexOf() :-
+        // console.log(arr.indexOf(30));//2 
+        // console.log(arr.indexOf(80));//-1
+
+        // lastIndexOf()
+        // console.log(arr.lastIndexOf(20));//7
+
+        ////concat() :- to join 2 or more arrays into single array and return new array
+        // let frontend = ["html" , "css" , "Js" , "React" , "Bootstrap"];
+        // let backend = ["java" , "python" ,"javascript" , "php"];
+        // let db = ["mysql" , "oracle" , "mongoDB"];
+        
+        // let fullstack=frontend.concat(backend , db);
+        // console.log(fullstack);
+
+
+        // push() , pop() , shift() , unshift()
+        // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+        // users[5] = "Tejas";
+        // users[7] = "Siva";
+        // console.log(users);
+     // push():- this method will push the value to the last index of an array
+       /*  let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+            console.log(users);
+            users.push("Annapoorna");
+            users.push("Rakshitha" , "Tulasi" , "Sai" )
+            console.log(users);
+            */
+    // pop() :- it is used to remove the value from the last index of an array
+        // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+        // console.log(users);
+        // users.pop();
+        // users.pop();
+        // users.pop();
+        // users.pop();
+        // users.pop();
+        // console.log(users);
+
+
+    // unshift() :- it is used to add the value to the starting index of an array.
+    // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+    // console.log(users);
+    // users.unshift("Kavya");
+    // users.unshift("siva" , "Venkat");
+    // console.log(users);
+
+    // shift():- it is used to remove the value from starting index
+    //  let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+    //  console.log(users);
+    //  users.shift();
+    //  console.log(users);
+
+
+    // slice():- it will give the part of the array as an output based on start index and end index
+        // end index will not be considered
+        // slice will not modify original array
+
+    // let num = [10 , 20 , 30,40,50,60,70,80,90];
+    // console.log(num);
+    // let x  = num.slice(2 , 4);
+    // console.log(x);//[30, 40]
+
+    // let x  = num.slice(2 , 5);
+    // console.log(x);//[30 , 40 , 50]
+
+    // console.log(num);
+
+    // let x = num.slice(-4 , -2);//[60, 70]
+    // console.log(x);
+
+    // console.log(num.slice(2));//[30, 40, 50, 60, 70, 80, 90]
+    // console.log(num.slice(-6));//[40, 50, 60, 70, 80, 90]
+
+
+    //splice(startindex , deleteCount , newvalue);
+        // original array will be modified by splice method.
+    // let num = [10 , 20 , 30,40,50,60,70,80,90];
+    // let x = num.splice(1 , 5);
+    // console.log(x);//[20, 30, 40, 50, 60]
+    // console.log(num);//[10, 70, 80, 90]
+
+    // console.log(num.splice(-2));//[80, 90]
+    // console.log(num.splice(-5 , 2));//[50, 60]
+
+
+    // sort() :- arranging the array elements either in ascending order / descending order
+
+    // let n = [8,4,2,6,9,3,1,7,6,25];
+    // console.log(n);
+    // let x1 = n.sort();
+    // console.log(x1);//[1, 2, 3, 4, 6, 6, 7, 8, 9]
+
+    // let x1 = n.sort((a , b)=>{
+    //     return a-b;
+    // });
+    // console.log(x1);//[1, 2, 3, 4, 6, 6, 7, 8, 9]
+
+    // let x1 = n.sort((a , b)=>{
+    //     return b-a;
+    // });
+    // console.log(x1);//[9, 8, 7, 6, 6, 4, 3, 2, 1]
+
+
+
+    // find() :- it is used to find a value in the given array 
+            // - if the value which your are searching is present it returns the same value
+            // - if the value is not present the  it returns undefined.
+    // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+
+    //     let findValue = users.find((val)=> val == "Vivek");
+    //     console.log(findValue);//Vivek
+    //     let findValue1 = users.find((val)=> val == "siva");
+    //     console.log(findValue1);//undefined
+
+
+    // findIndex :- it is used to find a index value of a specified value in the method.
+                //if the value is present in the array this method returns itss index value.
+                // if value is not present it return -1.
+            //     let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+                
+            //    let x =  users.findIndex((i)=>i == "Hemanth");
+            //    console.log(x);//4
+            //     let x1 =  users.findIndex((i)=>i == "Sudha");
+            //    console.log(x1);//-1
+
+
+            //reverse()
+            // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+            // let rev = users.reverse();
+            // console.log(rev);//['Hemanth', 'Bhuvan', 'Sudhakar Bhat', 'Vivek', 'Rakshitha']
+
+
+
+            //join():- it is a method which is used to convert array into string format.
+            // let users = ["Rakshitha" , "Vivek" , "Sudhakar Bhat" , "Bhuvan" , "Hemanth"];
+            // console.log(users , typeof(users));
+            // let x = users.join("/");
+            // console.log(x , typeof(x));
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+    </script>
+</body>
+</html>

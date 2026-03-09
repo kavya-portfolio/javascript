@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // class inheritance
+
+    //     class parent
+    //     {
+    //         constructor(name,age,city){
+    //             this.name=name;
+    //             this.age=age;
+    //             this.city=city;
+    //         }
+    //     }
+    //     let p1 = new parent("ram",41,"ayodya");
+    //     console.log(p1);
+
+
+    // //    "inheritance can be done with a keyword called(EXTENDS)"
+    //     class child extends parent
+    //     {
+    //         constructor(name,age,city ,qual)
+    //         {
+    //             super(name , age , city);
+    //             this.qual = qual;
+    
+    //         }
+    //     }
+    //     let c1  = new child("lava","24","lahore","king of lahore");
+    //     console.log(c1);
+
+    //   inheritance with constructor
+    //   function parent(name,age)
+    //   {
+    //     this.name = name;
+    //     this.age = age;
+    //   }
+    //   let p1 = new parent("x" , 46);
+    //   console.log(p1);
+
+    //   function child(name,age,city)
+    //   {
+        
+    //     parent.apply(this,[name,age]);
+    //     this.city = city;
+    //   }
+    //   let c1 = new child("y",22,"tum");
+    //   console.log(c1);
+
+    //   prototype inheritance with constructor functions
+    function Employee(name,city)
+    {
+        this.name=name;
+        this.city=city;
+    };
+    Employee.prototype.company = "amazon";
+    Employee.prototype.details = function()
+    {
+        return `My name is ${this.name}working in ${this.company}`;
+    }
+    let el = new Employee("kavya","tumkuru");
+
+
+    function worker(name,age,city)
+    {
+        Employee.call(this.name)
+    }
+
+
+
+
+     </script>
+</body>
+</html>

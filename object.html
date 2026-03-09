@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Objects in Javascript</h1>
+    <script>
+        // let userdetails = {
+        //     username: "kavyashree",
+        //     age: 23,
+        //     city: "tumkur",
+        //     email: "kavya1234@gmail.com",
+        //     phone: 12344556789
+        // };
+
+        // // To add new property fron outside the object literal.
+        // userdetails.qualification = "MCA";
+        // // To read.
+        // console.log(userdetails.age);
+        // // To update exisiting property
+
+
+        // let userdetails = {
+        //     name : "anusha",
+        //     email : "anu123@gmail.com",
+        //     company : "Amaxon",
+        //     designation : ["dev" , "testing"],
+        //     addres : {
+        //         city :"kitturu",
+        //         area :{
+        //             arename : "adarshanagara",
+        //             streno : 133,
+        //             pincode :{
+        //                 pin1 : 987,
+        //                 pin2 : 1234,
+        //             }
+        //         }
+        //     }
+        // };
+        // console.log(userdetails.name);
+        // console.log(userdetails.email);
+        // console.log(userdetails.designation[0]);
+        // console.log(userdetails.addres.city);
+        // console.log(userdetails.addres.area.arename);
+        // console.log(userdetails.addres.area.pincode.pin1);
+
+        // // OR
+
+
+        // console.log(userdetails["designation"][0]);
+
+
+
+        // Obejects and Methods.
+
+        // let userDetails = {
+        //     username: "kavyashree",
+        //     age: 23,
+        //     city: "tumkur",
+        //     email: "kavya1234@gmail.com",
+        //     phone: 12344556789
+        // };
+
+        // object.values
+        // let val = Object.values(userDetails);
+        // console.log(val);
+
+        // // object.keys
+        // let key = Object.keys(userDetails);
+        // console.log(key);
+
+        // object.entries: this method will take both keys and values and returns in the forms of array.
+        // let entry = Object.entries(userDetails);
+        // console.log(entry);
+        // console.table(entry);
+
+        //Object.seal
+        // let sealObj = Object.seal(userDetails);
+        //     userDetails.company = "Meta";
+        //     delete userDetails.phone;
+        //     userDetails.username = "Sudhu";
+        // console.log(userDetails);
+
+        //Object.isSealed
+        // console.log(Object.isSealed(userDetails));//true
+
+        // Object.freeze
+        // Object.freeze(userDetails);
+        //     userDetails.company = "Meta";
+        //     delete userDetails.phone;
+        //     userDetails.username = "Sudhu";
+        // console.log(userDetails);
+
+
+        // call, Apply and bind Method.
+        // function Details(battery , memory)
+        // {
+        //     console.log(this);
+        //     return `product name : ${this.person};
+        //     screen size : ${this.ram};
+        //     processor : ${this.processor};
+        //     bettry : ${battery};
+        //     memory : ${memory}`;      
+        //       }
+
+            //   call method.
+            // let x = Details.calls(product , "200000ah", "500gb");
+            // console.log(x);
+
+            // // Apply Method.
+            // let y = Details.apply(product["250000ah", "1TB"]);
+            // console.log(y);
+
+            // // Bind Method.
+            // let z = Details.bind(product);
+            // console.log(z("20kmah","1TB"));
+            // comsole.log(z("30kmah","5TB"));
+
+            
+
+
+    </script>
+</body>
+
+</html>
